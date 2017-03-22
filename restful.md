@@ -4,9 +4,15 @@
 `{feedback: result, ...}` result is 'Success' or 'Failure'
 
 - User 
+	- get other user's information {login required}
+		- `GET /users/<uid>`
+	- get user his own information {login required}
+		- `GET /users/self`
+	- update user's profile,  {login required}
+		- `PUT /users/update --data description=<description>&phone=<phone>&...`
 - Item
 	- create a new item {login required}
-		- `POST /items/create --data cid=<cid>&price=<price>&quantity=<quantity>&tags=[tags]&attributes={title:<title>, description:<description>, condition=<condition>, ...}` (`tags`,`attributes` are json)
+		- `POST /items/create --data cid=<cid>&price=<price>&quantity=<quantity>&tags=[tags]&attributes={title:<title>, description:<description>, condition=<condition>, ...}` (`tags`,`attributes` are json, the full list of attributes should be determined by `attributes` of corresponding `category`)
 	- get detail information of an item
 		- `GET /items/<iid>`
 	- Upload new pictures for an item, support multiple pictures uploading, file type: `.jpg, .png, .jpeg` {login required}
@@ -17,10 +23,10 @@
 		- `GET /items/<iid>/pictures/<p>`
 	- show a thumbnail
 		- `GET /items/<iid>/thumbnails/<p>`
-	- show comments
-		- `GET /items/<iid>/comments`	(return: list of [uid, content, timestamp])
 	- add comment {login required}
 		- `POST /items/<iid>/comments --data content=<content>`
+<!-- 	- show comments
+		- `GET /items/<iid>/comments`	(return: list of [uid, content, timestamp]) -->
 	
 
 - Category
