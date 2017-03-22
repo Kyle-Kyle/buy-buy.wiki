@@ -25,7 +25,7 @@
 
 - Category
 	- get category list
-		- `GET /categories` (return: {feedback:'..', category_list:[..]})
+		- `GET /categories` (return: {feedback:'..', categories:[..]})
 	- get items of one category
 		- `GET /categories/<cid>/items` (return: {feedback:'..', items:[..]})
 
