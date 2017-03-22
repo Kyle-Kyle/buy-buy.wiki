@@ -22,8 +22,12 @@
 	- add comment {login required}
 		- `POST /items/<iid>/comments --data content=<content>`
 	
+
 - Category
-        - get detail information of a category
+	- get category list
+		- `GET /categories` (return: {feedback:'..', category_list:[..]})
+	- get items of one category
+		- `GET /categories/<cid>/items` (return: {feedback:'..', items:[..]})
 
 - Follow
 - Message
