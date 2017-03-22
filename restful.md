@@ -23,5 +23,7 @@
 		- `POST /items/<iid>/comments --data content=<content>`
 	
 - Category
+        - get detail information of a category
+
 - Follow
 - Message
