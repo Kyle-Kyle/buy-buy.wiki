@@ -1,4 +1,4 @@
-**This Wiki is still under "developing". It's about the API which back-end provides for front-end. Our function declarations and implementations are already in our source code. Due to time limit, we haven't finished all of this wiki up to now. However, since the source code is ready, this wiki document will soon be finished.**
+*This Wiki is still under "developing". It's about the API which back-end provides for front-end. Our function declarations and implementations are already in our source code. Due to time limit, we haven't finished all of this wiki up to now. However, since the source code is ready, this wiki document will soon be finished.*
 # RESTful API
 
 - Return format:
