@@ -7,3 +7,6 @@
 
 - login
 	- `POST /users/login --data username=<username>&password=<password>` or `--data email=<email>&password=<password>`
+
+- reset password
+- logout
