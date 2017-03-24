@@ -1,18 +1,36 @@
 *This Wiki is still under "developing". It's about the API which back-end provides for front-end. Our function declarations and implementations are already in our source code. Due to time limit, we haven't finished all of this wiki up to now. However, since the source code is ready, this wiki document will soon be finished.*
+
 # RESTful API
 
 - Return format:
 `{feedback: result, ...}` result is 'Success' or 'Failure'
 
 - User 
+	- get user information
+		- `GET /users/<uid>`
+		- return: {feedback:'..', user:..}
+	- get self information
+		- `GET /users/self`
+		- return: {feedback:'..', user:..}
+	- update user info
+		- ` `
+		- 
+	- get items of a user
+		- `GET /user/self/items`
+		- return: {feedback:'..', items:[..]}
+	
 - Item
-	- create a new item {login required}
+	- create a new item (**login** required)
 		- `POST /items/create --data cid=<cid>&price=<price>&quantity=<quantity>&tags=[tags]&attributes={title:<title>, description:<description>, condition=<condition>, ...}` (`tags`,`attributes` are json)
 	- get detail information of an item
 		- `GET /items/<iid>`
-	- Upload new pictures for an item, support multiple pictures uploading, file type: `.jpg, .png, .jpeg` {login required}
+	- update infomation of an item (**login** required)
+		- `PUT /items/<iid> --data cid=<cid>&price=<price>&quantity=<quantity>&tags=[tags]&attributes={title:<title>, description:<description>, condition=<condition>, ...}` (`tags`,`attributes` are json)
+	- delete an item (**login** required)
+		- `DELETE /items/<iid>`
+	- Upload new pictures for an item, support multiple pictures uploading, file type: `.jpg, .png, .jpeg` (**login** required) 
 		- `POST	/items/<iid>/upload -F pic=@filename`
-	- Delete a picture from a item {login required}
+	- Delete a picture from a item (**login** required) 
 		- `DELETE /items/<iid>/pictures/<p>`
 	- show a picture
 		- `GET /items/<iid>/pictures/<p>`
@@ -20,7 +38,7 @@
 		- `GET /items/<iid>/thumbnails/<p>`
 	- show comments
 		- `GET /items/<iid>/comments`	(return: list of [uid, content, timestamp])
-	- add comment {login required}
+	- add comment (**login** required) 
 		- `POST /items/<iid>/comments --data content=<content>`
 	
 - Category
@@ -45,8 +63,7 @@
 		- return: {feedback:'..', followers:[..]}
 - Message
 	- send message (**login** required)
-		- `POST /messages/<uid>`
-		- request: need 'uid' and 'content' in body
+		- `POST /messages/<uid> --data uid=<uid>&content=<content>`
 		- return: {feedback:'..', message:message}
 	- check new messages (**login** required)
 		- `GET /users/new_messages`
@@ -56,8 +73,7 @@
 		- return: {feedback:'..', message:..}
 - Transaction
 	- send buy request (**login** required)
-		- `POST /transactions/create`
-		- request: need 'iid' in body
+		- `POST /transactions/create --data iid=<iid>`
 		- return: {feedback:'..', transaction: ..}
 	- seller confirm the transaction (**login** required)
 		- `GET /transactions/:tid/confirm`
