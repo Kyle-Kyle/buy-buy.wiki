@@ -31,17 +31,57 @@
 		- `GET /categories/<cid>/items` 
 		- return: {feedback:'..', items:[..]}
 - Follow
-	- follow a user
+	- follow a user (**login** required)
 		- `GET /follow/<uid>` 
 		- return: {feedback:'..', follow:..}
-	- unfollow a user
+	- unfollow a user (**login** required)
 		- `GET /unfollow/<uid>` 
 		- return: {feedback:'..'}
-	- list followees
+	- list followees (**login** required)
 		- `GET /follow/followees`
 		- return: {feedback:'..', followees:[..]}
-	- list followers
+	- list followers (**login** required)
 		- `GET /follow/followers`
 		- return: {feedback:'..', followers:[..]}
 - Message
+	- send message (**login** required)
+		- `POST /messages/<uid>`
+		- request: need 'uid' and 'content' in body
+		- return: {feedback:'..', message:message}
+	- check new messages (**login** required)
+		- `GET /users/new_messages`
+		- return: {feedback:'..', msg_buf:[..]} (msg_buf is a list of sender uid)
+	- get messages from a certain sender (**login** required)
+		- `GET /users/<uid>`
+		- return: {feedback:'..', message:..}
+- Transaction
+	- send buy request (**login** required)
+		- `POST /transactions/create`
+		- request: need 'iid' in body
+		- return: {feedback:'..', transaction: ..}
+	- seller confirm the transaction (**login** required)
+		- `GET /transactions/:tid/confirm`
+		- return: {feedback:'..', transaction: ..}
+	- receiver confirm the transaction (**login** required)
+		- `GET /transactions/:tid/receive`
+		- return: {feedback:'..', transaction: ..}
+	- seller reject the transaction (**login** required)
+		- `GET /transactions/:tid/reject`
+		- return: {feedback:'..', transaction: ..}
 
+- Testing (only for testing use)
+	- get all the database data
+		- `GET /showdbs`
+		- return: 
+		```javascript
+			{
+			feedback:'..', 
+		 	dbs:{
+				user:[..],
+				item:[..],
+				category:[..],
+				follow:[..],
+				message:[..],
+				transaction:[..]
+			}} 
+			```
