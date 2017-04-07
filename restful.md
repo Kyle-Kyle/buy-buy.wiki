@@ -63,7 +63,7 @@
 		- return: {feedback:'..', followers:[..]}
 - Message
 	- send message (**login** required)
-		- `POST /messages/<uid> --data uid=<uid>&content=<content>`
+		- `POST /messages/<uid> --data content=<content>`
 		- return: {feedback:'..', message:message}
 	- check new messages (**login** required)
 		- `GET /users/new_messages`
