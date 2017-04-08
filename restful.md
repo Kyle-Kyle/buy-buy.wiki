@@ -16,8 +16,11 @@
 		- `PUT /users/update --data <profile>` (profile: {nickname: .., description: .., phone: .., wechat: .., email: .., qq: .., facebook: ..})
 		- return: {feedback:'..', user:..}
 	- get items of a user
-		- `GET /user/self/items`
+		- `GET /users/self/items`
 		- return: {feedback:'..', items:[..]}
+	- get all the users that have chat with me
+		- `GET /users/contacts`
+		- return: {feedback:'..', contacts:[..]} (contacts is a list of uid, e.g [1,2,3])
 	
 - Item
 	- create a new item (**login** required)
