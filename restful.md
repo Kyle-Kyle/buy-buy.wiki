@@ -69,7 +69,7 @@
 		- `GET /users/new_messages`
 		- return: {feedback:'..', msg_buf:[..]} (msg_buf is a list of sender uid)
 	- get messages from a certain sender (**login** required)
-		- `GET /users/<uid>`
+		- `GET /messages/<uid>`
 		- return: {feedback:'..', message:..}
 - Transaction
 	- send buy request (**login** required)
