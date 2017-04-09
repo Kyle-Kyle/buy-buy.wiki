@@ -72,7 +72,7 @@
 	- check new messages (**login** required)
 		- `GET /users/new_messages`
 		- return: {feedback:'..', msg_buf:[..]} (msg_buf is a list of sender uid)
-	- get messages from a certain sender (**login** required)
+	- get chat content with another user (**login** required)
 		- `GET /messages/<uid>`
 		- return: {feedback:'..', message:..}
 - Transaction
