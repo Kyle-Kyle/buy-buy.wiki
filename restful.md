@@ -92,6 +92,10 @@
 		- `GET /transactions/:tid/cancel`
 		- return: {feedback:'..', transaction: ..}
 
+- Search
+	- search items using a keyword
+		- `GET /search?keyword=<keyword>`
+		- return: {feedback:'..', items: [..]}
 - Testing (only for testing use)
 	- get all the database data
 		- `GET /showdbs`
@@ -108,4 +112,5 @@
 				transaction:[..]
 			}} 
 		```
+
 
