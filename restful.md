@@ -88,6 +88,9 @@
 	- seller reject the transaction (**login** required)
 		- `GET /transactions/:tid/reject`
 		- return: {feedback:'..', transaction: ..}
+	- buyer cancel the transaction (**login** required)
+		- `GET /transactions/:tid/cancel`
+		- return: {feedback:'..', transaction: ..}
 
 - Testing (only for testing use)
 	- get all the database data
@@ -105,3 +108,4 @@
 				transaction:[..]
 			}} 
 		```
+
