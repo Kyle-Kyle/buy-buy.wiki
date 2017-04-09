@@ -96,6 +96,11 @@
 	- search items using a keyword
 		- `GET /search?keyword=<keyword>`
 		- return: {feedback:'..', items: [..]}
+
+- Recommend
+	- get some recommended items based on how popular a category is
+		- `GET /recommends`
+		- return: [..] (a list of items)
 - Testing (only for testing use)
 	- get all the database data
 		- `GET /showdbs`
@@ -112,5 +117,6 @@
 				transaction:[..]
 			}} 
 		```
+
 
 
