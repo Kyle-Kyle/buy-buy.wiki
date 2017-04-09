@@ -27,6 +27,7 @@
 		- `POST /items/create --data cid=<cid>&price=<price>&quantity=<quantity>&tags=[tags]&attributes={title:<title>, description:<description>, condition=<condition>, ...}` (`tags`,`attributes` are json)
 	- get detail information of an item
 		- `GET /items/<iid>`
+                - notice: **different** from what it shows in `/showdbs`, the `cid` in the returned dict is actually a `category`, e.g: ... cid:{"name":"books","_id":"58e8d54d1a9a4056cf810714","sold":0} ...
 	- update infomation of an item (**login** required)
 		- `PUT /items/<iid> --data cid=<cid>&price=<price>&quantity=<quantity>&tags=[tags]&attributes={title:<title>, description:<description>, condition=<condition>, ...}` (`tags`,`attributes` are json)
 	- delete an item (**login** required)
