@@ -51,7 +51,7 @@
 		- return: {feedback:'..',categories:[..]}
 	- get items of one category
 		- `GET /categories/<cid>/items` 
-		- return: {feedback:'..', items:[..]}
+		- return: {feedback:'..', items:[..]} (the `cid` of each item here is a string)
 - Follow
 	- follow a user (**login** required)
 		- `GET /follow/<uid>` 
