@@ -61,10 +61,10 @@
 		- return: {feedback:'..'}
 	- list followees (**login** required)
 		- `GET /follow/followees`
-		- return: {feedback:'..', followees:[..]}
+		- return: {feedback:'..', followees:[..]} (followees is a list of uid)
 	- list followers (**login** required)
 		- `GET /follow/followers`
-		- return: {feedback:'..', followers:[..]}
+		- return: {feedback:'..', followers:[..]} (followers is a list of uid)
 - Message
 	- send message (**login** required)
 		- `POST /messages/<uid> --data content=<content>`
