@@ -13,7 +13,7 @@
 		- `GET /users/self`
 		- return: {feedback:'..', user:..}
 	- update user info
-		- `PUT /users/update --data <profile>` (profile: {nickname: .., description: .., phone: .., wechat: .., email: .., qq: .., facebook: ..})
+		- `PUT /users/update --data nickname=<nickname>&description=<description>&phone=<phone>&wechat=<wechat>&email=<email>&qq=<qq>&facebook=<facebook>`
 		- return: {feedback:'..', user:..}
 	- get items of a user
 		- `GET /users/self/items`
