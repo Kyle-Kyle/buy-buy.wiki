@@ -76,6 +76,9 @@
 		- `GET /messages/<uid>`
 		- return: {feedback:'..', message:..}
 - Transaction
+	- get transaction info (**login** required)
+		- `GET /transactions/<tid>`
+		- return: {feedback: '..', transaction: ..}
 	- send buy request (**login** required)
 		- `POST /transactions/create --data iid=<iid>`
 		- return: {feedback:'..', transaction: ..}
