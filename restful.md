@@ -100,7 +100,7 @@
 		- basic use: `GET /search?keyword=<keyword>`
 		- options:`minprice`,`maxprice`,`cid`,`tags`(`tags` is JSON)
 		- e.g `GET /search?keyword=<keyword>&minprice=50&tags=["good"]`
-		- return: {feedback:'..', items: [..]} (items matching `tags` will appear on the top of returned list)
+		- return: {feedback:'..', items: [..]} 
 
 - Recommend
 	- get some recommended items based on how popular a category is
