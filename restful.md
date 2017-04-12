@@ -99,8 +99,8 @@
 - Search
 	- search items using a keyword
 		- basic use: `GET /search?keyword=<keyword>`
-		- options:`minprice`,`maxprice`,`cid`,`tags`(`tags` is JSON)
-		- e.g `GET /search?keyword=<keyword>&minprice=50&tags=["good"]`
+		- options:`minprice`,`maxprice`,`cid`,`tags`(`tags` is JSON), `page`(mininum is 0)
+		- e.g `GET /search?keyword=<keyword>&minprice=50&tags=["good"]&page=1`
 		- return: {feedback:'..', items: [..]} 
 
 - Recommend
