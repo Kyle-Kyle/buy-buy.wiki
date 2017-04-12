@@ -15,8 +15,11 @@
 	- update user info
 		- `PUT /users/update --data nickname=<nickname>&description=<description>&phone=<phone>&wechat=<wechat>&email=<email>&qq=<qq>&facebook=<facebook>`
 		- return: {feedback:'..', user:..}
-	- get items of a user
+	- get items of me
 		- `GET /users/self/items`
+		- return: {feedback:'..', items:[..]}
+	- get items of a user
+		- `GET /users/<uid>/items`
 		- return: {feedback:'..', items:[..]}
 	- get all the users that have chat with me
 		- `GET /users/contacts`
@@ -122,3 +125,4 @@
 				transaction:[..]
 			}} 
 		```
+
